@@ -23,6 +23,7 @@ public partial class MainWindow : Window
 
         bool movimientoValido = juego.Jugar(posicion);
 
+        //Indica casilla ocupada
         if (!movimientoValido)
         {
             MessageBox.Show("Casilla ocupada");
@@ -31,6 +32,7 @@ public partial class MainWindow : Window
 
         boton.Content = juego.JugadorActual.Simbolo;
 
+        //Reiniciar el juego
         if (juego.HayGanador())
         {
             MessageBox.Show($"{juego.JugadorActual.Nombre} ganó");

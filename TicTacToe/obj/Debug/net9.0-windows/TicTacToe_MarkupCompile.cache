@@ -1,19 +1,19 @@
 ﻿TicTacToe
-
+1.0.0.0
 
 winexe
 C#
 .cs
-C:\Users\furci\Documents\POO 2026\Tictactoe\tictactoe\obj\Debug\net9.0-windows\
+C:\Users\betty\TicTacToepro\TicTacToe\obj\Debug\net9.0-windows\
 TicTacToe
 none
 false
 TRACE;DEBUG;NET;NET9_0;NETCOREAPP;WINDOWS;WINDOWS7_0;NET5_0_OR_GREATER;NET6_0_OR_GREATER;NET7_0_OR_GREATER;NET8_0_OR_GREATER;NET9_0_OR_GREATER;NETCOREAPP3_0_OR_GREATER;NETCOREAPP3_1_OR_GREATER;WINDOWS7_0_OR_GREATER
-C:\Users\furci\Documents\POO 2026\Tictactoe\tictactoe\App.xaml
+C:\Users\betty\TicTacToepro\TicTacToe\App.xaml
 11407045341
 
-7195964893
-200754226803
+9293172662
+2001563160148
 MainWindow.xaml;
 
 False
